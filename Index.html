@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi niña hermosa 🎀</title>
+    <style>
+        :root {
+            --pink-primary: #ffb7ce;
+            --pink-dark: #ff85a2;
+            --white-soft: #fff5f8;
+            --kitty-red: #ff0044;
+        }
+
+        body {
+            background-color: var(--pink-primary);
+            background-image: radial-gradient(#ffcae0 2px, transparent 2px);
+            background-size: 30px 30px;
+            font-family: 'Arial Rounded MT Bold', 'Helvetica', sans-serif;
+            color: #5d5d5d;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 550px;
+            background: white;
+            margin: 40px 20px;
+            padding: 40px 30px;
+            border-radius: 40px;
+            border: 6px solid var(--pink-dark);
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+            position: relative;
+            z-index: 10;
+        }
+
+        .header-decoration {
+            font-size: 60px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        h1 {
+            color: var(--pink-dark);
+            font-size: 2.2rem;
+            margin-top: 0;
+            text-shadow: 2px 2px #ffe0e9;
+        }
+
+        .age-badge {
+            background: var(--pink-dark);
+            color: white;
+            padding: 8px 25px;
+            border-radius: 50px;
+            font-size: 1.4rem;
+            display: inline-block;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 10px rgba(255, 133, 162, 0.4);
+        }
+
+        .message-box {
+            text-align: left;
+            line-height: 1.8;
+            font-size: 1.1rem;
+            color: #444;
+            background: #fffafa;
+            padding: 25px;
+            border-radius: 20px;
+            border: 2px dashed var(--pink-primary);
+            margin-bottom: 25px;
+        }
+
+        .distance-text {
+            color: #d05a7e;
+            font-weight: bold;
+            font-size: 1.3rem;
+            text-align: center;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .highlight {
+            color: var(--pink-dark);
+            font-weight: bold;
+        }
+
+        .virtual-gift {
+            background: #ffeef2;
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 20px;
+            border: 1px solid var(--pink-primary);
+        }
+
+        .floating-elements {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .heart {
+            position: absolute;
+            animation: float 6s infinite linear;
+            opacity: 0.7;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(110vh) rotate(0deg); opacity: 0; }
+            10% { opacity: 0.8; }
+            90% { opacity: 0.8; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+
+        button {
+            background: var(--kitty-red);
+            color: white;
+            border: none;
+            padding: 18px 35px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(255, 0, 68, 0.3);
+            margin-top: 10px;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            background: #e6003d;
+        }
+
+        .footer {
+            margin-top: 25px;
+            font-size: 0.85rem;
+            color: var(--pink-dark);
+            font-style: italic;
+        }
+
+        .kitty-ears {
+            position: absolute;
+            top: -45px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .ear {
+            width: 50px;
+            height: 50px;
+            background: white;
+            border: 6px solid var(--pink-dark);
+            border-radius: 15px 15px 0 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="floating-elements" id="heartContainer"></div>
+
+    <div class="container">
+        <div class="kitty-ears">
+            <div class="ear"></div>
+            <div class="ear"></div>
+        </div>
+        
+        <span class="header-decoration">🎀</span>
+        <h1>¡Feliz Cumpleaños, Amor!</h1>
+        <div class="age-badge">¡Ya son 17! 🎂</div>
+
+        <div class="message-box">
+            <span class="distance-text">Mi princesa, hoy el corazón me late un poquito más fuerte... 💓</span>
+            
+            <p>Si pudiera pedir un deseo hoy, no sería dinero ni fama, sería simplemente <span class="highlight">poder romper la distancia que nos separa</span>.</p>
+            
+            <p>Me duele muchísimo no poder estar ahí para verte soplar tus  17 velitas para abrazarte tan fuerte que el tiempo se detenga o para ser el primero en darte un beso de cumpleaños.</p>
+
+            <p>Es difícil estar lejos en una fecha tan importante. Miro mi pantalla y daría lo que fuera por que este mensaje no fuera texto, sino palabras susurradas al oído. Me encantaría estar a tu lado para consentirte, llevarte mil cosas de <span class="highlight">Hello Kitty</span> y recordarte en persona lo hermosa que eres.</p>
+
+            <p>Pero aunque hoy mis brazos no puedan rodearte, quiero que sepas que <span class="highlight">mi mente y mi alma no se han movido de tu lado</span> en todo el día. Eres lo más real que tengo, y estos 17 años son solo el comienzo de todo lo que nos falta por vivir juntos.</p>
+        </div>
+
+        <div class="virtual-gift">
+            <p><b>"Eres el 'Hello' de mi 'Kitty'. Gracias por existir, aunque sea a través de una pantalla por ahora."</b></p>
+            <button onclick="mostrarSorpresa()">¡Haz clic aquí, mi vida!</button>
+        </div>
+
+        <div id="sorpresa" style="display:none; margin-top: 25px; animation: fadeIn 1s;">
+            <h2 style="color: var(--kitty-red);">💕 ¡TE AMO INFINITO! 💕</h2>
+            <p>Prometo que pronto la distancia será solo un recuerdo.<br>¡Disfruta mucho tu día, hermosa!</p>
+            <span style="font-size: 40px;">🐱🌸🎀</span>
+        </div>
+
+        <div class="footer">
+            Con todo mi amor, solo para ti ❤️
+        </div>
+    </div>
+
+    <script>
+        // Lógica para los corazones y brillos flotantes
+        const container = document.getElementById('heartContainer');
+        const elements = ['🌸', '💖', '🎀', '✨', '🐾', '🍭'];
+
+        function createElement() {
+            const el = document.createElement('div');
+            el.className = 'heart';
+            el.style.left = Math.random() * 100 + 'vw';
+            el.style.fontSize = Math.random() * 20 + 15 + 'px';
+            el.style.animationDuration = Math.random() * 3 + 4 + 's';
+            el.innerText = elements[Math.floor(Math.random() * elements.length)];
+            container.appendChild(el);
+
+            setTimeout(() => {
+                el.remove();
+            }, 7000);
+        }
+
+        // Crear elementos continuamente
+        setInterval(createElement, 300);
+
+        function mostrarSorpresa() {
+            const sorpresa = document.getElementById('sorpresa');
+            sorpresa.style.display = 'block';
+            sorpresa.scrollIntoView({ behavior: 'smooth' });
+            
+            // Efecto de confeti simple
+            for(let i=0; i<30; i++) {
+                setTimeout(createElement, i * 50);
+            }
+            
+            alert("¡Felices 17 años, mi amor! Eres la niña más hermosa del mundo. 🐱🎀");
+        }
+    </script>
+</body>
+</html>
